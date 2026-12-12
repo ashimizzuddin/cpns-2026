@@ -1,0 +1,23 @@
+{
+  "no": 19,
+  "slug": "19-Kejaksaan",
+  "instansi": "Kejaksaan Republik Indonesia",
+  "short": "Kejaksaan",
+  "seed_url": "https://rekrutmen.kejaksaan.go.id/pengumuman",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CPNS Kejaksaan RI TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://rekrutmen.kejaksaan.go.id/media/pengumuman/2026/PENG-1_2026_Pengadaan_CPNS_2026_signed.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1300073,
+      "pages": 23,
+      "sha256": "13b2e428fcf266e4a1c32aee436f92fd35603c784b2d5e3508d7889ef6cc73c3",
+      "downloaded_at": "2026-12-02T22:15:55+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

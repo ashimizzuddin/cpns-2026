@@ -1,0 +1,23 @@
+{
+  "no": 1,
+  "slug": "01-Kemdiktisaintek",
+  "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+  "short": "Kemdiktisaintek",
+  "seed_url": "https://osdm.kemdiktisaintek.go.id/pengadaan",
+  "status": "lengkap",
+  "note": "PDF resmi final 429 halaman. Memuat 6.772 baris formasi (Lampiran I 250 baris; Lampiran II 6.522 baris) dengan total 10.456 kebutuhan. Sejak 7 Desember 2026 formasi ini sudah masuk API BKN/SSCASN (7.254 baris; 10.456 kebutuhan); PDF tetap diarsipkan untuk verifikasi.",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Seleksi Penerimaan CPNS Kemdiktisaintek TA 2026 (Final)",
+      "kind": "pengumuman",
+      "source_url": "https://osdm.kemdiktisaintek.go.id/pengadaan/uploads/announcements/PENGUMUMAN-SELEKSI-PENERIMAAN-CPNS-KEMDIKTISAINTEK-TA-2026-u-3cda8211ffc8.pdf",
+      "file": "PENGUMUMAN_SELEKSI_PENERIMAAN_CPNS_KEMDIKTISAINTEK_TA_2026-_FINAL.pdf",
+      "bytes": 2089891,
+      "pages": 429,
+      "sha256": "92f426725848a4d290b526059c483133f48047fea04c65b3aa422af8bb41270a",
+      "downloaded_at": "2026-12-04T16:59:00+07:00"
+    }
+  ],
+  "updated_at": "2026-12-07T22:45:00+07:00"
+}

@@ -1,0 +1,12 @@
+{
+  "no": 6,
+  "slug": "06-Kementerian-Koperasi",
+  "instansi": "Kementerian Koperasi",
+  "short": "Kemenkop",
+  "seed_url": "https://pengumuman-cpns2026.kop.go.id/",
+  "status": "link-only",
+  "note": "Situs dilindungi WAF Cloudflare dan menolak akses otomatis. Buka link resmi secara manual.",
+  "errors": [],
+  "files": [],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

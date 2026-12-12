@@ -1,0 +1,23 @@
+{
+  "no": 23,
+  "slug": "23-BSSN",
+  "instansi": "Badan Siber dan Sandi Negara",
+  "short": "BSSN",
+  "seed_url": "https://www.bssn.go.id/cpns-bssn-2026/",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Seleksi Pengadaan CPNS BSSN TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://www.bssn.go.id/media/uploads/2026/11/PUM-Seleksi-Pengadaan-CPNS-BSSN-TA-2026_revisi-BKN.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 436477,
+      "pages": 14,
+      "sha256": "1d5531ee51e7b819a69a4d8f9a971a762b48e3fcd538f08070c4d3815db9404c",
+      "downloaded_at": "2026-12-02T22:15:56+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

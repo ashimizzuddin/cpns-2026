@@ -1,0 +1,33 @@
+{
+  "no": 21,
+  "slug": "21-BPK",
+  "instansi": "Badan Pemeriksa Keuangan",
+  "short": "BPK",
+  "seed_url": "https://rekrutmen-asn.bpk.go.id/jalur/cpns/",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CPNS pada Pelaksana BPK TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2026/11/1-S.Peng-Pengumuman-Tentang-Pengadaan-Calon-Pegawai-Negeri-Sipil-Pada-Pelaksana-Badan-Pemeriksa-Keuangan-TA-2026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1169048,
+      "pages": 38,
+      "sha256": "c75bffcc7aaf201a45bbfb7c0090db9afdd5341d7cb3277c0e30247b9790eb4f",
+      "downloaded_at": "2026-12-02T22:15:55+07:00"
+    },
+    {
+      "label": "Pengumuman Kualifikasi Pendidikan CPNS BPK TA 2026",
+      "kind": "lampiran",
+      "source_url": "https://rekrutmen-asn.bpk.go.id/wp-content/uploads/2026/12/2-S.Peng-Pengumuman-Tentang-Kualifikasi-Pendidikan-pada-Pengadaan-CPNS-BPK-TA-2026-SIGNED.pdf",
+      "file": "02-kualifikasi-pendidikan.pdf",
+      "bytes": 881330,
+      "pages": 3,
+      "sha256": "dc8bdd38692a815d4b581c4882886a76442d5885fcaa84d6523e5ee487787c0e",
+      "downloaded_at": "2026-12-02T22:15:55+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

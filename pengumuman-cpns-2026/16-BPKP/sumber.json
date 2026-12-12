@@ -1,0 +1,53 @@
+{
+  "no": 16,
+  "slug": "16-BPKP",
+  "instansi": "Badan Pengawasan Keuangan dan Pembangunan",
+  "short": "BPKP",
+  "seed_url": "https://www.bpkp.go.id/id/pengumuman/X69D/pengumuman-seleksi-cpns-bpkp-ta-2026",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan PNS BPKP TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://www.bpkp.go.id/assets//pengumuman/file/1/20261127161700 Pengumuman Pengadaan PNS BPKP TA 2026_signed.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1392804,
+      "pages": 6,
+      "sha256": "42831bd0a1570ec06f14c3985ee3d08314e11fdcf84323737e6a097634f9cd4b",
+      "downloaded_at": "2026-12-02T22:16:50+07:00"
+    },
+    {
+      "label": "Lampiran I - Rincian Jabatan",
+      "kind": "lampiran",
+      "source_url": "https://www.bpkp.go.id/assets//pengumuman/file/1/20261127161701 Lampiran I Rincian Jabatan.pdf",
+      "file": "02-lampiran-1-rincian-jabatan.pdf",
+      "bytes": 228218,
+      "pages": 6,
+      "sha256": "f2565f03cc8e104f3ba99827bff10cea40adcc1c18b3dacfca94969367ee40e6",
+      "downloaded_at": "2026-12-02T22:16:50+07:00"
+    },
+    {
+      "label": "Lampiran II - Alokasi Unit Kerja Formasi",
+      "kind": "lampiran",
+      "source_url": "https://www.bpkp.go.id/assets//pengumuman/file/1/20261127161802 Lampiran II Alokasi Unit Kerja Formasi.pdf",
+      "file": "03-lampiran-2-alokasi-unit-kerja.pdf",
+      "bytes": 391470,
+      "pages": 35,
+      "sha256": "431c027dc0a02cd9bb05d6cc39f3166da785d33998f312d3dd07cc224fe1d954",
+      "downloaded_at": "2026-12-02T22:16:50+07:00"
+    },
+    {
+      "label": "Lampiran III - Poin-Poin Surat Pernyataan",
+      "kind": "lampiran",
+      "source_url": "https://www.bpkp.go.id/assets//pengumuman/file/1/20261127161803 Lampiran III Poin-Poin Surat Pernyataan.pdf",
+      "file": "04-lampiran-3-surat-pernyataan.pdf",
+      "bytes": 225716,
+      "pages": 1,
+      "sha256": "d31309e02d98ca1fba6cc3ad28e8425cc9b8979c6c6fb9672bb62ebf9a2c031e",
+      "downloaded_at": "2026-12-02T22:16:51+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

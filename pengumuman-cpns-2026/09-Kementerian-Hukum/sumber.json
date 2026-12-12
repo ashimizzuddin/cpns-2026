@@ -1,0 +1,23 @@
+{
+  "no": 9,
+  "slug": "09-Kementerian-Hukum",
+  "instansi": "Kementerian Hukum",
+  "short": "Kemenkum",
+  "seed_url": "https://casn.kemenkum.go.id/",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pembukaan Seleksi Pengadaan CPNS Kemenkum TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://casn.kemenkum.go.id/download/1",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1500500,
+      "pages": 17,
+      "sha256": "bf9dfc9ecd285e2fbc8d0fa45c90df6fdabdec8458d6cfa0b48443875d66c317",
+      "downloaded_at": "2026-12-02T22:15:41+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

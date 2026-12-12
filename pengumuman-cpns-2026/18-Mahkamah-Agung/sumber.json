@@ -1,0 +1,23 @@
+{
+  "no": 18,
+  "slug": "18-Mahkamah-Agung",
+  "instansi": "Mahkamah Agung RI",
+  "short": "MA",
+  "seed_url": "https://rekrutmen.mahkamahagung.go.id/cpns2026",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CPNS MA RI TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://www.mahkamahagung.go.id/media/15386",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 330089,
+      "pages": 17,
+      "sha256": "9758c767791f02405af11c9b3a403d755e48ee3ccc6ded0ba419c9547eef1165",
+      "downloaded_at": "2026-12-02T22:16:51+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

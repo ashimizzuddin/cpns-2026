@@ -1,0 +1,23 @@
+{
+  "no": 14,
+  "slug": "14-Kementerian-Keuangan",
+  "instansi": "Kementerian Keuangan",
+  "short": "Kemenkeu",
+  "seed_url": "https://rekrutmen.kemenkeu.go.id/pengumuman",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Rekrutmen CPNS Kementerian Keuangan Tahun 2026",
+      "kind": "pengumuman",
+      "source_url": "https://rekrutmen.kemenkeu.go.id/api/Pengumuman/DokumenPengumuman/fc64ddd7-7a0d-40a1-9f47-07e5f11396ef",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 542588,
+      "pages": 20,
+      "sha256": "f9ff0771d217e682d6ae499af4054364d4bda19d9c93a18cfefe8e3f37d7bf22",
+      "downloaded_at": "2026-12-02T22:15:50+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

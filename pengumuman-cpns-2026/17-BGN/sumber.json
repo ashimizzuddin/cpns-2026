@@ -1,0 +1,23 @@
+{
+  "no": 17,
+  "slug": "17-BGN",
+  "instansi": "Badan Gizi Nasional",
+  "short": "BGN",
+  "seed_url": "https://www.bgn.go.id/news/pengumuman/pengumuman-seleksi-cpns-badan-gizi-nasional-tahun-anggaran-2026",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Seleksi CPNS BGN TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://drive.google.com/uc?export=download&id=15rhLSxg2MdqSynsw23b4m_PRjCuQHhyz",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1932457,
+      "pages": 167,
+      "sha256": "f2e97ee97f3ec89f17c6388a11b208520b1e1fe60b8b1146fc177052a8ff4cbb",
+      "downloaded_at": "2026-12-02T22:15:54+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

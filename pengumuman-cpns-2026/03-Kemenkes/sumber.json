@@ -1,0 +1,53 @@
+{
+  "no": 3,
+  "slug": "03-Kemenkes",
+  "instansi": "Kementerian Kesehatan",
+  "short": "Kemenkes",
+  "seed_url": "https://casn.kemkes.go.id/Pengumuman.rpd",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CPNS 2026",
+      "kind": "pengumuman",
+      "source_url": "https://casn.kemkes.go.id/documents26/cpns/Pengumuman_Pengadaan_CPNS_2026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1114792,
+      "pages": 10,
+      "sha256": "ca60dc317f271b2685ef4ae025c88f63f278b969dc7c7282b1e29bbf25f16c18",
+      "downloaded_at": "2026-12-02T22:16:38+07:00"
+    },
+    {
+      "label": "Perubahan Kualifikasi Pendidikan",
+      "kind": "lampiran",
+      "source_url": "https://casn.kemkes.go.id/documents26/cpns/Pengumuman_Perubahan_Kualdik_pada_Pengadaan_CPNS_2026.pdf",
+      "file": "02-perubahan-kualifikasi-pendidikan.pdf",
+      "bytes": 979697,
+      "pages": 2,
+      "sha256": "68873abcbaea3c08edf0eeab5c8442b4261ef6298b0f4d217c8147a388edaabe",
+      "downloaded_at": "2026-12-02T22:16:40+07:00"
+    },
+    {
+      "label": "Lampiran 1 - Format Surat Keterangan Penyandang Disabilitas",
+      "kind": "formulir",
+      "source_url": "https://casn.kemkes.go.id/documents26/cpns/Lampiran_1_CPNS_FORMAT_SURAT_KETERANGAN_PENYANDANG_DISABILITAS.pdf",
+      "file": "03-lampiran-1-disabilitas.pdf",
+      "bytes": 298141,
+      "pages": 2,
+      "sha256": "348212462dc9cf009d038cbcb11ce43081c1cefe909115d97b4bea49ad7adcd7",
+      "downloaded_at": "2026-12-02T22:16:43+07:00"
+    },
+    {
+      "label": "Lampiran 2 - SE Persyaratan Kualifikasi Pendidikan dan STR",
+      "kind": "lampiran",
+      "source_url": "https://casn.kemkes.go.id/documents26/cpns/Lampiran_2_SE_Persyaratan_Kualdik_dan_STR_CPNS_2026.pdf",
+      "file": "04-lampiran-2-kualdik-str.pdf",
+      "bytes": 1580273,
+      "pages": 21,
+      "sha256": "07526317be1f42cc8d3f369055bb74ba202cfeeaaf598baa54c7a3e0ee3c545e",
+      "downloaded_at": "2026-12-02T22:16:49+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

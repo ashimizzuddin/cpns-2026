@@ -1,0 +1,23 @@
+{
+  "no": 8,
+  "slug": "08-KKP",
+  "instansi": "Kementerian Kelautan dan Perikanan",
+  "short": "KKP",
+  "seed_url": "https://sdmao.kkp.go.id/article/pengumuman/",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan PNS KKP TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://portal-repo.kkp.go.id/s/iSdYzTWWjiHWk2A/download/PENGUMUMAN%20PENGADAAN%20PEGAWAI%20NEGERI%20SIPIL%20DI%20LINGKUNGAN%20KEMENTERIAN%20KELAUTAN%20DAN%20PERIKANAN%20TAHUN%20ANGGARAN%202026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 2140665,
+      "pages": 88,
+      "sha256": "34f955951cac86f5c49cae2eeff9b2ca378763e2ea115da8cac4b5caaa674997",
+      "downloaded_at": "2026-12-02T22:15:36+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

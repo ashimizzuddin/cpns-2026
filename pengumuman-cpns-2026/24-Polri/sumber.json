@@ -1,0 +1,12 @@
+{
+  "no": 24,
+  "slug": "24-Polri",
+  "instansi": "Kepolisian Negara Republik Indonesia",
+  "short": "Polri",
+  "seed_url": "https://penerimaan.polri.go.id/",
+  "status": "link-only",
+  "note": "Situs penerimaan Polri tidak dapat diakses dari jaringan ini (connection timeout).",
+  "errors": [],
+  "files": [],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

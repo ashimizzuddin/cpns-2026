@@ -1,0 +1,12 @@
+{
+  "no": 10,
+  "slug": "10-Kemenimipas",
+  "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+  "short": "Kemenimipas",
+  "seed_url": "https://kemenimipas.go.id/produk-kepegawaian/informasi-cpns",
+  "status": "link-only",
+  "note": "Halaman Informasi CPNS di situs Kemenimipas mengembalikan 404 saat snapshot. Formasi tetap tayang di SSCASN.",
+  "errors": [],
+  "files": [],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

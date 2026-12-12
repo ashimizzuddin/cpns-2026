@@ -1,0 +1,43 @@
+{
+  "no": 20,
+  "slug": "20-BPS",
+  "instansi": "Badan Pusat Statistik",
+  "short": "BPS",
+  "seed_url": "https://casn.bps.go.id/",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Lowongan CPNS BPS Tahun 2026",
+      "kind": "pengumuman",
+      "source_url": "https://casn.bps.go.id/assets/docs/2026/20261129-Pengumuman-Lowongan-CPNS-BPS-Tahun-2026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 838208,
+      "pages": 9,
+      "sha256": "8c4b6fdac8f9e99954d4ef3d5380c1b7214f82d422fab1321c6a7e0ea06a2f3d",
+      "downloaded_at": "2026-12-02T22:16:51+07:00"
+    },
+    {
+      "label": "Lampiran - Rincian Alokasi Kebutuhan CPNS BPS TA 2026",
+      "kind": "lampiran",
+      "source_url": "https://casn.bps.go.id/assets/docs/2026/Lampiran-Rincian-Alokasi-Kebutuhan-CPNS-BPS-TA-2026.pdf",
+      "file": "02-lampiran-rincian-alokasi.pdf",
+      "bytes": 1663994,
+      "pages": 184,
+      "sha256": "ec892931416e2f83e20ee9e3ed71c23d018f69bf1f1fce305e9b391453ebd5ac",
+      "downloaded_at": "2026-12-02T22:16:52+07:00"
+    },
+    {
+      "label": "Jadwal Seleksi Pengadaan CPNS TA 2026",
+      "kind": "jadwal",
+      "source_url": "https://casn.bps.go.id/assets/docs/2026/S-Instansi-Jadwal-Seleksi-CPNS-Tahun-2026.pdf",
+      "file": "03-jadwal-seleksi.pdf",
+      "bytes": 373674,
+      "pages": 3,
+      "sha256": "b909822f63b1cfe42a45928b326811d6775b5ec5d5e30ee08925afac4f415d1c",
+      "downloaded_at": "2026-12-02T22:16:52+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

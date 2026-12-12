@@ -1,0 +1,23 @@
+{
+  "no": 15,
+  "slug": "15-Kementerian-Pertanian",
+  "instansi": "Kementerian Pertanian",
+  "short": "Kementan",
+  "seed_url": "https://casn.pertanian.go.id/2026/pengumuman",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Seleksi Pengadaan CPNS Kementan TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://casn.pertanian.go.id/berkas/01a229d1-adaa-7c41-9d0c-3d29e7ffad16/pengumuman-cpns-kementan-tahun-2026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1441434,
+      "pages": 17,
+      "sha256": "771334f0a8187e53897a5c4a18ace1f6f27bfba1e5cd8dd0b0a573d679a1d53a",
+      "downloaded_at": "2026-12-02T22:15:50+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

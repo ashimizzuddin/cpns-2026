@@ -1,0 +1,43 @@
+{
+  "no": 4,
+  "slug": "04-Kemenag",
+  "instansi": "Kementerian Agama",
+  "short": "Kemenag",
+  "seed_url": "https://kemenag.go.id/informasi/pengumuman-pengadaan-calon-pegawai-negeri-sipil-kementerian-agama-republik-indonesia-tahun-anggaran-2026",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CPNS Kemenag TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://cms2025.kemenag.go.id/storage/files/Pengumuman tentang Pengadaan Calon Pegawai Negeri Sipil Kementerian Agama Tahun Anggaran 2026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 3361445,
+      "pages": 7,
+      "sha256": "118f3ec2e72ff2f89868ea44fcdfd4b3ab22e5b893c6a10bb37e42c210c94ffe",
+      "downloaded_at": "2026-12-02T22:15:14+07:00"
+    },
+    {
+      "label": "Lampiran I - Jadwal Pelaksanaan Seleksi CPNS",
+      "kind": "jadwal",
+      "source_url": "https://cms2025.kemenag.go.id/storage/files/Lampiran I Pengumuman CPNS Tahun Anggaran 2026.pdf",
+      "file": "02-lampiran-1.pdf",
+      "bytes": 3363131,
+      "pages": 2,
+      "sha256": "7b595e03259900fb093dfd1f80fe960b48388ce069630d9c53c4a20ec0890ec8",
+      "downloaded_at": "2026-12-02T22:15:17+07:00"
+    },
+    {
+      "label": "Lampiran II Pengumuman CPNS TA 2026",
+      "kind": "lampiran",
+      "source_url": "https://cms2025.kemenag.go.id/storage/files/Lampiran II Pengumuman CPNS Tahun Anggaran 2026.pdf",
+      "file": "03-lampiran-2.pdf",
+      "bytes": 914741,
+      "pages": 171,
+      "sha256": "bcb89e69e60e83d78282884170720acbc0e7a36c6cfbcd5353a9dfdc172d6532",
+      "downloaded_at": "2026-12-02T22:15:18+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

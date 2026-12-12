@@ -1,0 +1,33 @@
+{
+  "no": 5,
+  "slug": "05-Kementerian-Kehutanan",
+  "instansi": "Kementerian Kehutanan",
+  "short": "Kemenhut",
+  "seed_url": "https://casn.kehutanan.go.id/",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CASN Kementerian Kehutanan TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://drive.google.com/uc?export=download&id=1I1fNjdkKrQl8Hs0q2OzSr9_CaiVfAyhz",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 19972899,
+      "pages": 19,
+      "sha256": "58dfe836af6e521a65ebef4f6ccdeb6d816c47c89f8ad612a8d53f5f688d3d81",
+      "downloaded_at": "2026-12-02T22:15:24+07:00"
+    },
+    {
+      "label": "Lampiran Pengumuman Pengadaan CASN Kementerian Kehutanan TA 2026",
+      "kind": "lampiran",
+      "source_url": "https://drive.google.com/uc?export=download&id=1oWU0_95r63Z-cK3gv5Hf_9cbAFV45FY2",
+      "file": "02-lampiran.pdf",
+      "bytes": 4868974,
+      "pages": 630,
+      "sha256": "59199ea1962ad3d3c1fd2edda615a3c1985d2656307aefa0d108db7d0b7a43fd",
+      "downloaded_at": "2026-12-02T22:15:32+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}

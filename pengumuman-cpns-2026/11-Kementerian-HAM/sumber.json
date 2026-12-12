@@ -1,0 +1,23 @@
+{
+  "no": 11,
+  "slug": "11-Kementerian-HAM",
+  "instansi": "Kementerian Hak Asasi Manusia",
+  "short": "KemenHAM",
+  "seed_url": "https://kemenham.go.id/seleksi-cpns-2026",
+  "status": "lengkap",
+  "note": "",
+  "errors": [],
+  "files": [
+    {
+      "label": "Pengumuman Pengadaan CPNS Kementerian HAM TA 2026",
+      "kind": "pengumuman",
+      "source_url": "https://cdn3.kemenham.go.id/Pengumuman%20Pengadaan%20CPNS%20Kementerian%20HAM%20TA%202026.pdf",
+      "file": "01-pengumuman-cpns-2026.pdf",
+      "bytes": 1033748,
+      "pages": 16,
+      "sha256": "5ebdd66fc7b9a3e1bf85998ee368146e745cc086b94fbd9025012c1e5f00378c",
+      "downloaded_at": "2026-12-02T22:15:41+07:00"
+    }
+  ],
+  "updated_at": "2026-12-03T07:57:12+07:00"
+}
